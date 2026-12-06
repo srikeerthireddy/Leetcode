@@ -366,4 +366,20 @@ Leetcode is solve the questions
 | ------- |
 | [0278-first-bad-version](https://github.com/srikeerthireddy/Leetcode/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/srikeerthireddy/Leetcode/tree/master/0374-guess-number-higher-or-lower) |
+## Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/srikeerthireddy/Leetcode/tree/master/0100-same-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/srikeerthireddy/Leetcode/tree/master/0100-same-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/srikeerthireddy/Leetcode/tree/master/0100-same-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/srikeerthireddy/Leetcode/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
